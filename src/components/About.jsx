@@ -56,13 +56,13 @@ const About = () => {
                                 <div className="w-24 h-24 rounded-full bg-primary flex items-center justify-center text-white mx-auto mb-6 shadow-lg">
                                     <Award size={40} />
                                 </div>
-                                <h4 className="text-xl font-bold text-slate-900 mb-2 underline decoration-primary underline-offset-4">ICAI Certified Firm</h4>
+                                <h4 className="text-xl font-bold text-slate-900 mb-2 underline decoration-primary underline-offset-4">Trusted Since 2010</h4>
                                 <p className="text-slate-500 max-w-xs mx-auto">Adhering to the highest standards of professional ethics and technical excellence.</p>
                             </div>
                         </div>
-                        {/* Visual Decoration */}
+                        {/* Visual Decoration
                         <div className="absolute -top-4 -right-4 w-32 h-32 bg-accent opacity-10 rounded-full" />
-                        <div className="absolute -bottom-4 -left-4 w-24 h-24 bg-primary opacity-10 rounded-full" />
+                        <div className="absolute -bottom-4 -left-4 w-24 h-24 bg-primary opacity-10 rounded-full" /> */}
                     </motion.div>
                 </div>
             </div>

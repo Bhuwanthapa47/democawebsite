@@ -87,7 +87,7 @@ const Hero = () => {
                         </div>
                         <div>
                             <p className="text-xs text-slate-500 font-medium">Talk to Expert</p>
-                            <p className="text-sm font-bold text-slate-900">+91 999 999 9999</p>
+                            <p className="text-sm font-bold text-slate-900">+91 98557 38747</p>
                         </div>
                     </div>
                 </motion.div>

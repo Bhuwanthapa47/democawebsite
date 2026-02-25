@@ -30,7 +30,7 @@ const Navbar = () => {
                             <Briefcase size={24} />
                         </div>
                         <span className={`text-xl font-bold tracking-tight ${isScrolled ? 'text-primary' : 'text-white'}`}>
-                            FIRM NAME
+                            CA Associates
                         </span>
                     </div>
 

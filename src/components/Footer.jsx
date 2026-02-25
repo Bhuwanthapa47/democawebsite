@@ -13,7 +13,7 @@ const Footer = () => {
                             <div className="p-2 rounded-lg bg-primary text-white">
                                 <Briefcase size={24} />
                             </div>
-                            <span className="text-xl font-bold text-primary tracking-tight uppercase">FIRM NAME</span>
+                            <span className="text-xl font-bold text-primary tracking-tight uppercase">CA Associates</span>
                         </div>
                         <p className="text-slate-500 mb-6 leading-relaxed">
                             Professional Chartered Accountancy firm dedicated to providing comprehensive financial solutions with integrity and excellence.
@@ -61,7 +61,7 @@ const Footer = () => {
 
                 <div className="pt-8 border-t border-slate-200 text-center">
                     <p className="text-slate-400 text-sm italic font-medium">
-                        © {currentYear} FIRM NAME. All rights reserved. Registered with Institute of Chartered Accountants of India (ICAI).
+                        © {currentYear} caassociates. All rights reserved. Registered with Institute of Chartered Accountants of India (ICAI).
                     </p>
                 </div>
             </div>

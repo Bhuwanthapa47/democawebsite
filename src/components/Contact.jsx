@@ -23,8 +23,8 @@ const Contact = () => {
 
                         <div className="space-y-6">
                             {[
-                                { icon: Phone, label: 'Call Us', value: '+91 999 999 9999', color: 'text-blue-400' },
-                                { icon: Mail, label: 'Email Us', value: 'contact@cafirmname.com', color: 'text-emerald-400' },
+                                { icon: Phone, label: 'Call Us', value: '+91 98557 38747', color: 'text-blue-400' },
+                                { icon: Mail, label: 'Email Us', value: 'contact@caassociates.com', color: 'text-emerald-400' },
                                 { icon: MapPin, label: 'Visit Us', value: '123, Financial District, New Delhi, India', color: 'text-rose-400' },
                             ].map((item, i) => (
                                 <div key={i} className="flex items-start gap-4">
